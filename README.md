@@ -24,6 +24,18 @@ El formulario debe solicitar estos campos:
 - Producto interesado
 - Estado del lead
 
+## Validaciones esperadas
+
+Se espera validar como minimo:
+
+- Nombre del cliente: no debe estar vacio y debe tener al menos 3 caracteres.
+- DNI/RUC: no debe estar vacio, debe contener solo numeros y debe tener 8 digitos para DNI o 11 digitos para RUC.
+- Telefono: no debe estar vacio, debe contener solo numeros y debe tener al menos 9 digitos.
+- Producto interesado: no debe estar vacio.
+- Estado del lead: debe seleccionarse una opcion valida.
+
+Si alguna validacion falla, se debe mostrar un mensaje claro indicando que dato falta o es incorrecto.
+
 ## Estados disponibles
 
 El campo de estado debe permitir elegir una de estas opciones:
